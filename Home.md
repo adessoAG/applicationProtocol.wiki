@@ -18,7 +18,7 @@ interface PriceCalculator {
 }
 ```
 It is an interface with no implementation in the system. 
-A detailed description on how to emulate an interface look at the page: [Emulated Interfaces](Emulated Interfaces)
+A detailed description on how to emulate an interface look at the page: [Emulated Interfaces](EmulatedInterfaces)
 
 # Implementation classes
 To implement the functionality required for the emulation you can provide implementation beans. The above diagram uses for example the beans BasePriceCalculator, EmployeeDiscountCalculator and VoucherDiscountCalculator. There are some rules to write implementations. For further information read the following page: [Implementations](Implementations)
