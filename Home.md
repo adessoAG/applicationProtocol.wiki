@@ -1,4 +1,4 @@
-#Application Protocol
+# Application Protocol
 The readme file contained the motivation for the implementation. This part contains the documentation on how to use it. 
 
 This part is at work at the moment. Sorry for not being finished yet. 
