@@ -47,12 +47,7 @@ public MethodImplementationBuilder  methodIdentifier(String methodIdentifier);
 ```
 This way to select a method that is going to be implemented hinders to use of overloading. The method is selected only by its name, not by the parameter types. One could have used reflection Method objects, to identify the method. In this case, the use of the interface would have been much more complicated. For simplification, the method identifier was selected to identify the methods of the emulated interface. 
 
-To be able to return the appropriate type, it has to be specified. The return type of the emulated method has to be a specialization of ApplicationProtocol. This is required to be able to return more than one result. At first, the method returns the obvious result. This is the type parameter of the ApplicationProtocol used. 
+The next interface of the builder is the possibility to provide the bean operations. 
 ```java
-public MethodImplementationBuilder  returnValueType(Class<?> returnValueType);
+public MethodImplementationBuilder  beanOperation (BeanOperation operation);
 ```
-Example: 
-```java
-    public ApplicationProtocol<BigDecimal>
-```
-
