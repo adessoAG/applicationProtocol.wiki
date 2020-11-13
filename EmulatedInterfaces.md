@@ -35,6 +35,11 @@ The next step is to define the implementations of the interface methods. Each me
 public DaisyChainDispatcherFactory implementation(final MethodImplementation implementation);
 ```
 
+Last but not least, the builder starts its work with the build method. The result is the required proxy implementing the emulated interface. 
+```java
+public <T> T build();
+```
+
 ### MethodImplementation
 For each emulated method within the emulated interface, an instance of this class is required. A list of BeanOperations may be assigned to implement the functionality. To provide a BeanOperation a builder is provided. The bean operation is immutable as the other objects, too. 
 ```java
@@ -51,3 +56,20 @@ The next interface of the builder is the possibility to provide the bean operati
 ```java
 public MethodImplementationBuilder  beanOperation (BeanOperation operation);
 ```
+This operation may be called as often as many bean operations should reside on the calculation queue. Alternatively, you can provide a collection of 
+bean operations with the call:
+```java
+public MethodImplementationBuilder  beanOperations (Collection<? extends BeanOperation> operations);
+```
+
+Last but not least, the builder starts its work with the build method. The result is the required method implementation. 
+```java
+public MethodImplementation  build();
+```
+
+### BeanOperation
+BeanOperation is again an immutable class that is instantiated with help of a builder. The builder is provided as static method within the class. 
+```java
+public BeanOperationBuilder BeanOperation.builder();
+```
+
