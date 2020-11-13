@@ -32,7 +32,7 @@ Since the proxy is going to be specified programmatically there is no requiremen
 
 The next step is to define the implementations of the interface methods. Each method that will be called via the emulated interface is required to be specified this way. Methods for which no implementation is specified just return with a null return value. 
 ```java
-public DaisyChainDispatcherFactory operation(final MethodImplementation implementation);
+public DaisyChainDispatcherFactory implementation(final MethodImplementation implementation);
 ```
 
 ### MethodImplementation
